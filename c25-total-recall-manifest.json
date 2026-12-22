@@ -1,0 +1,14 @@
+{
+  "repo": "FacePrintPay/neptune-agent",
+  "stack": [
+    ".json(4)",
+    ".md(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "[How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)",
+  "file_count": 16,
+  "gh_pages_url": "https://faceprintpay.github.io/neptune-agent/",
+  "total_recall_matches": [],
+  "synced_at": "2026-12-21T21:24:34.004225"
+}
